@@ -67,6 +67,8 @@ A deployed frontend demo showcasing interactive 3D elements and modern web anima
 
 **Technologies:** Next.js, React, TypeScript, Three.js, GSAP, Tailwind CSS.
 
+- 🌐 [Live Demo](https://dental-landig-page-demo.vercel.app/)
+
 ---
 
 ## 📚 Currently Exploring
