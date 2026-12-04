@@ -6,6 +6,8 @@ I'm a Computer Science student and Full-Stack Web Developer interested in buildi
 
 I enjoy working across the stack — from crafting responsive user interfaces to designing backend logic, integrating databases, and building APIs.
 
+As a Scrimba Ambassador, I'm also interested in sharing learning resources, connecting with developers, and contributing to the developer community.
+
 I believe the best way to learn is by building, experimenting, and continuously improving.
 
 ---
@@ -81,6 +83,16 @@ A deployed frontend demo showcasing interactive 3D elements and modern web anima
 - Real-time web applications.
 - Interactive web experiences with Three.js.
   
+
+---
+
+
+## 🌍 Community & Ambassador
+
+- 🎓 **Scrimba Ambassador** — Representing and supporting the Scrimba learning community.
+- 📚 Passionate about helping developers learn, grow, and improve their coding skills.
+- 🔗 [Explore Scrimba](https://scrimba.com/?via=u426d6ac)
+
 
 ---
 
