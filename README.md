@@ -63,13 +63,26 @@ A nutrition and supplement e-commerce application featuring goal-based supplemen
 - 🌐 [Live Demo](https://nutirutio-n.vercel.app/)
 - 💻 [Source Code](https://github.com/louiesan/NutirutioN)
 
-### 2. Dental Clinic — Interactive 3D Landing Page
+
+### 2. Dachat — Real-Time Chat Application
+
+A real-time messaging platform featuring instant communication via Socket.IO, dynamic socket room management, live user presence tracking, and support for multiple concurrent connections. Uses MongoDB for persistent message and user data, with Redis explored for distributed connection state management.
+
+**Technologies:** Next.js, React, TypeScript, Node.js, Socket.IO, MongoDB, Redis, Tailwind CSS.
+
+- 🌐 [Live Demo](https://your-dachat-demo-link.vercel.app/)
+- 💻 [Source Code](https://github.com/louiesan/Dachat)
+
+
+
+### 3. Dental Clinic — Interactive 3D Landing Page
 
 A deployed frontend demo showcasing interactive 3D elements and modern web animation techniques.
 
 **Technologies:** Next.js, React, TypeScript, Three.js, GSAP, Tailwind CSS.
 
 - 🌐 [Live Demo](https://dental-landig-page-demo.vercel.app/)
+
 
 ---
 
