@@ -70,7 +70,7 @@ A real-time messaging platform featuring instant communication via Socket.IO, dy
 
 **Technologies:** Next.js, React, TypeScript, Node.js, Socket.IO, MongoDB, Redis, Tailwind CSS.
 
-- 🌐 [Live Demo]([Live Demo](https://client-navy-six-61.vercel.app/)
+- 🌐 [Live Demo](https://client-navy-six-61.vercel.app/)
 
 
 
