@@ -30,11 +30,11 @@ I believe the best way to learn is by building, experimenting, and continuously 
 
 **Frontend Development**
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,next,vite,tailwind,redux,python)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,next,vite,tailwind,redux)
 
 **Backend Development**
 
-![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,prisma)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis,prisma,python)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 ![Auth.js](https://img.shields.io/badge/Auth.js-purple?style=for-the-badge)
 ![Better Auth](https://img.shields.io/badge/Better%20Auth-black?style=for-the-badge)
