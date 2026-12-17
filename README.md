@@ -30,7 +30,7 @@ I believe the best way to learn is by building, experimenting, and continuously 
 
 **Frontend Development**
 
-![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,next,vite,tailwind,redux)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,ts,react,next,vite,tailwind,redux,python)
 
 **Backend Development**
 
